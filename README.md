@@ -1,5 +1,25 @@
 # ChronoSphere
-Java Swing desktop project • Object oriented programming
+**Java 21 · Swing · NetBeans · Object oriented programming**
+
+ChronoSphere is a desktop toolkit for calculating dates, comparing time zones and counting workdays. Six role menus give students, teachers, travellers and other users different paths to the tools.
+
+[Browse all Java files](ChronoSphereProject/src/) · [Start screen](ChronoSphereProject/src/ChronoSphere2.java) · [Role selection](ChronoSphereProject/src/PersonDetails.java) · [Original ZIP](ChronoSphereProject.zip)
+
+## Where to start
+
+| Question | Source |
+| --- | --- |
+| How does the user choose a role? | [PersonDetails](ChronoSphereProject/src/PersonDetails.java) opens one of six Swing forms. |
+| How do the menus differ? | [General](ChronoSphereProject/src/GeneralUser.java) · [Student](ChronoSphereProject/src/Student.java) · [Teacher](ChronoSphereProject/src/Teacher.java) · [Professional](ChronoSphereProject/src/Professional.java) · [Traveller](ChronoSphereProject/src/Traveller.java) · [Researcher](ChronoSphereProject/src/Researcher.java) |
+| Where are the calculations? | [Date difference](ChronoSphereProject/src/DateCalculator.java) · [Workdays](ChronoSphereProject/src/WorkdaysCalculator.java) · [Time zones](ChronoSphereProject/src/TimeZoneCalculator.java) · [Birth year](ChronoSphereProject/src/BirthYearEstimation.java) |
+| How are date events stored? | [HistoryFinder](ChronoSphereProject/src/HistoryFinder.java) reads [events.txt](ChronoSphereProject/events.txt). |
+| Where are quiz interactions handled? | [IQTester](ChronoSphereProject/src/IQTester.java) |
+
+## Open in NetBeans
+
+1. Clone the repository and open the [ChronoSphereProject](ChronoSphereProject/) folder in NetBeans with JDK 21.
+2. Open a Java file in Source view or the paired `.form` in Design view. Keep these files together.
+3. See [build configuration](ChronoSphereProject/nbproject/project.properties) and the reproduction note below before running. The original archive is preserved separately.
 
 ## Interface tour
 
@@ -39,7 +59,7 @@ Choose **Start**, enter user details and select a role. A student can open the d
 
 ## Inside the Java project
 
-[Download the original NetBeans archive](ChronoSphereProject.zip) and inspect `ChronoSphereProject/src`. The Swing forms separate user roles from tools such as `WorkdaysCalculator.java` and `TimeZoneCalculator.java`.
+The Swing forms separate user roles from tools such as `WorkdaysCalculator.java` and `TimeZoneCalculator.java`.
 
 The Start button in `ChronoSphere2.java` calls this handler. The executable statements are shown below.
 
@@ -52,5 +72,3 @@ private void jbtnStartActionPerformed(java.awt.event.ActionEvent evt) {
 ```
 
 **Reproduction note** — The archive references a Dashboard class that is missing from the supplied source and uses local image paths. The screenshots document the original interface. To reproduce it, restore the missing class and update the image paths before building.
-
-ChronoSphere is a practical, intelligent system developed entirely in Java using OOP principles. With its GUI and drag-and-drop design, it provides users with a friendly and efficient environment for performing various time-based operations. 
